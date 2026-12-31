@@ -1,0 +1,3 @@
+En Python aprendí a programar un juego.
+En Python desarrollé mi lógica de programación.
+En Python aprendí sobre bucles o ciclos para iterar estructuras de datos y cadenas.
